@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Project</title>
+</head>
+<body>
+  <h1>Welcome to MeghaSingh</h1>
+
+  <section id="form-instructions" style="padding: 16px; border: 1px solid #ddd; margin-bottom: 24px; background: #f9f9f9;">
+    <h2>Form Fill Instructions</h2>
+    <p>You can use either plain text lines or JSON here. The autofill script will read this block and fill the matching form inputs.</p>
+    <pre style="white-space: pre-wrap; font-family: inherit;">
+{
+  "name": "Alice Johnson",
+  "email": "alice.johnson@example.com",
+  "phone": "+91 98765 43210",
+  "address": "123 Main Street",
+  "city": "Bengaluru",
+  "postal": "560001",
+  "country": "India"
+}
+    </pre>
+  </section>
+
+  <div style="margin-bottom: 24px;">
+    <button type="button" data-action="fill-all" data-status="#all-form-fill-status" style="padding: 10px 18px; margin-right: 12px;">Auto-fill All Forms</button>
+    <span id="all-form-fill-status" style="margin-left: 12px; color: #333;"></span>
+  </div>
+
+  <form id="example-form" class="auto-fill-form" style="max-width: 600px; margin-bottom: 32px;">
+    <h2>Registration Form</h2>
+    <div style="margin-bottom: 12px;">
+      <label for="name">Full Name</label><br />
+      <input id="name" name="name" type="text" placeholder="Enter your full name" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="email">Email Address</label><br />
+      <input id="email" name="email" type="email" placeholder="Enter your email" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="phone">Phone Number</label><br />
+      <input id="phone" name="phone" type="tel" placeholder="Enter your phone" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="address">Street Address</label><br />
+      <input id="address" name="address" type="text" placeholder="Enter your street address" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="city">City</label><br />
+      <input id="city" name="city" type="text" placeholder="Enter your city" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="postal">Postal Code</label><br />
+      <input id="postal" name="postal" type="text" placeholder="Enter your postal code" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="country">Country</label><br />
+      <input id="country" name="country" type="text" placeholder="Enter your country" style="width:100%; padding:8px;" />
+    </div>
+
+    <button type="button" data-auto-fill-button data-target="#example-form" data-status="#form-fill-status" style="padding: 10px 18px;">Auto-fill Registration</button>
+    <div id="form-fill-status" class="form-fill-status" style="margin-top: 16px; color: #333;"></div>
+  </form>
+
+  <form id="shipping-form" class="auto-fill-form" style="max-width: 600px; margin-bottom: 32px;">
+    <h2>Shipping Form</h2>
+    <div style="margin-bottom: 12px;">
+      <label for="ship-name">Name</label><br />
+      <input id="ship-name" name="full_name" type="text" placeholder="Enter full name" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="ship-email">Email</label><br />
+      <input id="ship-email" name="email" type="email" placeholder="Enter email" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="ship-phone">Phone</label><br />
+      <input id="ship-phone" name="phoneNumber" type="tel" placeholder="Enter phone number" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="ship-address">Address</label><br />
+      <input id="ship-address" name="street" type="text" placeholder="Enter street address" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="ship-city">Town / City</label><br />
+      <input id="ship-city" name="city" type="text" placeholder="Enter city" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="ship-postal">Postal Code</label><br />
+      <input id="ship-postal" name="postal_code" type="text" placeholder="Enter postal code" style="width:100%; padding:8px;" />
+    </div>
+
+    <div style="margin-bottom: 12px;">
+      <label for="ship-country">Country</label><br />
+      <input id="ship-country" name="country" type="text" placeholder="Enter country" style="width:100%; padding:8px;" />
+    </div>
+
+    <button type="button" data-auto-fill-button data-target="#shipping-form" data-status="#shipping-form-fill-status" style="padding: 10px 18px;">Auto-fill Shipping</button>
+    <div id="shipping-form-fill-status" class="form-fill-status" style="margin-top: 16px; color: #333;"></div>
+  </form>
+
+  <!-- Load jQuery first -->
+  <script src="jquiry.js"></script>
+
+  <!-- Load custom scripts after jQuery -->
+  <script src="costum.js"></script>
+  <script src="layout.js"></script>
+  <script src="Mywork.js"></script>
+  <script src="app.js"></script>
+  <script src="form-filler.js"></script>
+</body>
+</html>
